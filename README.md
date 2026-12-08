@@ -1,4 +1,4 @@
-# 🌊 Hidrología Aplicada
+#  Hidrología Aplicada
 
 <p align="center">
   <img src="images/portada.png" width="750">
@@ -10,7 +10,7 @@
 
 ---
 
-## 📌 Descripción
+##  Descripción
 
 **Hidrología Aplicada** es un proyecto técnico enfocado en el análisis hidrológico mediante herramientas computacionales y métodos de ingeniería.
 
@@ -25,7 +25,7 @@ Incluye el estudio y aplicación de:
 
 ---
 
-## 🚀 Objetivo
+##  Objetivo
 
 Facilitar el aprendizaje de la hidrología aplicada mediante:
 
@@ -37,17 +37,17 @@ Facilitar el aprendizaje de la hidrología aplicada mediante:
 
 ---
 
-## 🧰 Herramientas utilizadas
+##  Herramientas utilizadas
 
-- Python 🐍  
-- Excel 📊  
-- GitHub Pages 🌐  
+- Python  
+- Excel   
+- GitHub Pages  
 - AutoCAD Civil 3D  
 - Métodos hidrológicos clásicos  
 
 ---
 
-## 🖼️ Ejemplo visual
+##  Ejemplo visual
 
 <p align="center">
   <img src="images/cuenca.png" width="650">
@@ -55,11 +55,10 @@ Facilitar el aprendizaje de la hidrología aplicada mediante:
 
 ---
 
-## 📂 Estructura del proyecto
+##  Estructura del proyecto
 
 
-
-🌊 Descripción del blog
+ Descripción del blog
 
 Hidrología Aplicada es un blog técnico enfocado en la ingeniería hidrológica, donde se comparten conceptos, métodos de cálculo, herramientas y aplicaciones prácticas para el análisis del agua en cuencas, escurrimientos, precipitación y modelación hidrológica.
 
